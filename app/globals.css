@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial;
+  background: #0b1020;
+  color: #e6e8ef;
+}
+.container {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+section {
+  background: #121833;
+  border: 1px solid #243;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+input,
+select,
+button,
+textarea {
+  background: #0f1430;
+  color: #e6e8ef;
+  border: 1px solid #334;
+  border-radius: 8px;
+  padding: 10px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+button.primary {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.grid {
+  display: grid;
+  gap: 12px;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.label {
+  font-size: 12px;
+  color: #9aa3b2;
+  margin-bottom: 6px;
+}
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+.warning {
+  color: #fbbf24;
+}
+.error {
+  color: #f87171;
+}
+.success {
+  color: #34d399;
+}
+.preview {
+  background: #0b1126;
+  border: 1px dashed #334;
+  padding: 12px;
+  border-radius: 8px;
+}
+hr {
+  border: none;
+  border-top: 1px solid #243;
+  margin: 16px 0;
+}
+.small {
+  font-size: 12px;
+  color: #9aa3b2;
+}
+.log {
+  max-height: 240px;
+  overflow: auto;
+  background: #0b1126;
+  border: 1px solid #223;
+  padding: 8px;
+  border-radius: 8px;
+}
+.progress {
+  height: 8px;
+  background: #0b1126;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #223;
+}
+.progress > span {
+  display: block;
+  height: 100%;
+  background: #22c55e;
+  width: 0%;
+  transition: width 0.2s;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #1f2937;
+  font-size: 12px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  border-bottom: 1px solid #243;
+  padding: 6px 8px;
+  text-align: left;
+}
